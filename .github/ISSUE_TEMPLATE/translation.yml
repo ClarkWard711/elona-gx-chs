@@ -1,0 +1,43 @@
+name: 译文问题
+description: 某处文字翻译错误、显示成乱码、或漏翻
+title: "[译文] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量填全，方便定位到具体文件。
+
+  - type: textarea
+    id: location
+    attributes:
+      label: 出现位置
+      description: 游戏里在哪个界面/哪里看到的
+      placeholder: 例：开局免责声明 / 物品→消耗品→药水 / 维尔尼斯 NPC 对话
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 现在显示成什么
+      description: 把错的那几个字抄下来，最好附截图
+      placeholder: 例：免读软件（应为 免费软件）
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你认为应该是
+      placeholder: 例：免费软件
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 游戏版本
+      placeholder: 2.32.1.2
+    validations:
+      required: false
