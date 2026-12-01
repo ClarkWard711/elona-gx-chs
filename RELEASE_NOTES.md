@@ -27,3 +27,10 @@
 ### 版权
 
 游戏本体版权归 Noa（Elona）、Ano（Elona+）、AnnaBannana/BloodyShade 等（Custom）、Ruin0x11/JianmengYu（Custom-GX）。
+### 制作说明
+
+本汉化的**译文和工程实现由 AI 完成**（DeepSeek 驱动的编码助手），人类负责版本选择、方向取舍和效果验收。
+
+- 译文：47,745 条字符串走 DeepSeek API 批量机翻，术语表约束
+- 工程：槽位字形方案、HSP 编译链、PE 图标修补，均为 AI 逐步调试完成
+- 因此译文属「机翻 + 术语表」水平，发现生硬或错译欢迎开 issue
